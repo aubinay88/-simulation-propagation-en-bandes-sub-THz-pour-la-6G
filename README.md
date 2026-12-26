@@ -1,5 +1,3 @@
-# -simulation-propagation-en-bandes-sub-THz-pour-la-6G
- Modéliser l'affaiblissement en espace libre, l'absorption par les gaz et la  pluie entre 100 et 300 GHz. Évaluer la portée atteignable et discuter des conditions climatiques  sahéliennes (poussière, humidité).
 # Propagation en bandes sub-THz (100-300 GHz) : code du projet
 
 Projet tutoré EPO, ICT 2e année, thème 8 : atténuation atmosphérique, portée et bilan de liaison pour la 6G.
@@ -50,6 +48,8 @@ Tous les scripts doivent être **à la racine du projet, à côté du dossier `v
 ├── sensibilite.py             figure 5
 ├── local.py                   paramètres climatiques de Ouagadougou
 ├── portee_locale.py           figure 6
+├── bilan_detaille.py          tableaux du bilan détaillé et figure 7
+├── sensibilite_climat.py      figures 8 et 9 (pluie, humidité) et sites par km²
 ├── rapport/
 │   └── figures/               figures produites pour le rapport
 └── annexes/
@@ -86,6 +86,8 @@ Tous les scripts doivent être **à la racine du projet, à côté du dossier `v
 | `sensibilite.py` | `python sensibilite.py` | `rapport/figures/fig5_sensibilite.png` et un tableau de portées dans le terminal |
 | `local.py` | `python local.py` | Altitude, température, intensités de pluie et densités de vapeur d'eau pour Ouagadougou (terminal) |
 | `portee_locale.py` | `python portee_locale.py` | `rapport/figures/fig6_portee_ouagadougou.png` et un tableau de portées dans le terminal |
+| `bilan_detaille.py` | `python bilan_detaille.py` | `rapport/figures/fig7_marge_distance.png` ; dans le terminal : atténuations aux fréquences clés, bilan à 500 m, SNR et capacité de Shannon, ouvertures d'antenne, nuages et brouillard (P.840) |
+| `sensibilite_climat.py` | `python sensibilite_climat.py` | `rapport/figures/fig8_portee_pluie.png`, `fig9_portee_humidite.png` ; dans le terminal : portées selon la pluie et l'humidité, sites par km² |
 
 ## 5. Ordre d'exécution
 
@@ -100,6 +102,8 @@ python portee.py                     # 3. figure 4
 python sensibilite.py                # 4. figure 5
 python local.py                      # 5. valeurs de Ouagadougou
 python portee_locale.py              # 6. figure 6
+python bilan_detaille.py             # 7. bilan détaillé et figure 7
+python sensibilite_climat.py         # 8. figures 8 et 9
 ```
 
 ## 6. Hypothèses du bilan de liaison
